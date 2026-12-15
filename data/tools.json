@@ -1,7 +1,7 @@
 {
   "keyword": "weavy ai api",
   "title": "Weavy AI API alternatives: callable creative workflows",
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-15",
   "capabilityChecks": [
     {
       "key": "restApi",
@@ -152,11 +152,11 @@
         "selfHostedRuntime": true
       },
       "live": {
-        "stars": 150363,
-        "lastPush": "2026-12-07T18:59:42Z",
-        "latestRelease": "v0.47.0",
-        "latestReleaseDate": "2026-12-02",
-        "checkedAt": "2026-12-07"
+        "stars": 151346,
+        "lastPush": "2026-12-15T01:21:15Z",
+        "latestRelease": "v0.49.0",
+        "latestReleaseDate": "2026-12-15",
+        "checkedAt": "2026-12-15"
       }
     },
     {
